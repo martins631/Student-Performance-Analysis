@@ -90,6 +90,9 @@ Second period grade (G2)
 
 Final grade (G3)
 
+## Dataset Used
+= <a href="https://github.com/martins631/Student-Performance-Analysis/blob/main/Student%20Performance%20Analysis.xlsx">Dataset</a>
+
 **⚠️ Note: The raw dataset shown is partial and used only to understand structure. All insights are based on the complete dataset visualized in Power BI.**
 
 ## 🛠️ Tools & Technologies Used
@@ -242,6 +245,13 @@ Fully interactive Power BI dashboard
 
 Multi-page analysis for **G1, G2, and G3**
 
+## Dashboard Images
+= <a href="https://github.com/martins631/Student-Performance-Analysis/blob/main/Student%20Performance%20Analysis%20IMG%201.png">Dashboard 1</a>
+
+= <a href="https://github.com/martins631/Student-Performance-Analysis/blob/main/Student%20Performance%20Analysis%20%20IMG%202.png">Dashboard 2</a>
+
+= <a href="https://github.com/martins631/Student-Performance-Analysis/blob/main/Student%20Performance%20Analysis%20IMG%203.png">Dashboard 3</a>
+
 ## 🧠 Skills Demonstrated
 
 Data Cleaning & Preparation
@@ -261,3 +271,13 @@ Analytical Thinking & Storytelling
 Oluwole Damilola [Martins]
 
 Data Analyst | Data Visualization | Business Intelligence
+
+## Dataset Used
+= <a href="https://github.com/martins631/Student-Performance-Analysis/blob/main/Student%20Performance%20Analysis.xlsx">Dataset</a>
+
+## Dashboard Images
+= <a href="https://github.com/martins631/Student-Performance-Analysis/blob/main/Student%20Performance%20Analysis%20IMG%201.png">Dashboard 1</a>
+
+= <a href="https://github.com/martins631/Student-Performance-Analysis/blob/main/Student%20Performance%20Analysis%20%20IMG%202.png">Dashboard 2</a>
+
+= <a href="https://github.com/martins631/Student-Performance-Analysis/blob/main/Student%20Performance%20Analysis%20IMG%203.png">Dashboard 3</a>
