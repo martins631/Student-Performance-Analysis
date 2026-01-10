@@ -253,8 +253,6 @@ Multi-page analysis for **G1, G2, and G3**
 = <a href="https://github.com/martins631/Student-Performance-Analysis/blob/main/Student%20Performance%20Analysis%20IMG%203.png">Dashboard 3</a>
 
 <img width="1245" height="673" alt="Student Performance Analysis IMG 1" src="https://github.com/user-attachments/assets/f2f1bef3-c10f-489d-9c60-3d952114e438" />
-<img width="1217" height="659" alt="Student Performance Analysis  IMG 2" src="https://github.com/user-attachments/assets/631ed7e2-510f-4f2c-90bb-ea113c4c4d3a" />
-<img width="1219" height="656" alt="Student Performance Analysis IMG 3" src="https://github.com/user-attachments/assets/4b1f7f0b-b6a4-4a21-850c-0fabc44b1cff" />
 
 ## 🧠 Skills Demonstrated
 
